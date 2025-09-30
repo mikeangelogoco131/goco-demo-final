@@ -1,0 +1,23 @@
+@import "pages/Home";
+@import "pages/About";
+@import "pages/Contact";
+@import "pages/ContactManager";
+@import "components/Navbar";
+@import "components/Footer";
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.page-content {
+    flex: 1;
+    padding: 20px;
+}
+
