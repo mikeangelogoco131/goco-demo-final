@@ -13,3 +13,7 @@ npm-debug.log
 yarn-error.log
 /.idea
 /.vscode
+// Ignore compiled Mix assets
+/public/js
+/public/css
+/public/mix-manifest.json
